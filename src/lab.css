@@ -1,0 +1,404 @@
+nav button {
+  padding: 10px 12px;
+  margin-bottom: 2px;
+}
+nav h5 {
+  margin-top: 20px;
+}
+.bottom {
+  margin-top: 16px;
+}
+.brand {
+  padding: 23px 21px 13px;
+}
+.twins,
+.steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.twins {
+  margin: 30px 0 4px;
+}
+.twins > div {
+  padding: 18px;
+  background: var(--bg);
+  border-radius: 10px;
+}
+.twins h2 {
+  font-size: 14px;
+}
+.lineplot {
+  display: block;
+  width: 100%;
+  max-height: 345px;
+  overflow: visible;
+  margin: 15px auto;
+}
+.twins svg {
+  max-height: 275px;
+}
+.lineplot text {
+  font-size: 12px;
+}
+.plotkeys {
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.plotkeys span {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.heat table {
+  font-size: 12px;
+}
+.heat .base {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+.steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.steps section {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin: 0;
+}
+.steps h2 {
+  margin-top: 12px;
+}
+.steps p {
+  margin-bottom: 18px;
+}
+.steps button {
+  margin-top: auto;
+}
+.intro {
+  background:
+    radial-gradient(ellipse at 95% -35%, #227669 0%, transparent 62%),
+    linear-gradient(130deg, #112332, #122739);
+  padding: clamp(26px, 4vw, 65px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.intro:after {
+  content: "";
+  position: absolute;
+  width: 55%;
+  aspect-ratio: 1;
+  right: -12%;
+  bottom: -68%;
+  background: repeating-radial-gradient(
+    ellipse,
+    transparent 0 12px,
+    #54eac545 13px 14px
+  );
+  transform: rotate(-37deg) scaleY(0.6);
+  z-index: -1;
+}
+.intro h1 {
+  margin-top: 16px;
+  font-size: clamp(29px, 4.2vw, 68px);
+  max-width: 700px;
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  color: white;
+}
+.intro p {
+  max-width: 480px;
+  font-size: 15px;
+  color: #bfcfda;
+  margin: 21px 0;
+}
+.intro .eyebrow {
+  color: #54ebc3;
+}
+.eyebrow {
+  letter-spacing: 0.03em;
+}
+.brief {
+  padding: clamp(20px, 4vw, 56px);
+  max-width: 1020px;
+}
+.brief h1,
+.brief h2 {
+  margin-top: 25px;
+}
+.brief p {
+  line-height: 1.75;
+  max-width: 90ch;
+  font-size: 14px;
+}
+.brief .scroll {
+  margin-inline: 0;
+}
+.cards section,
+.intro,
+.steps section,
+.brief,
+.rec {
+  animation: enter 0.25s ease-out;
+}
+.trace {
+  animation: appear 0.45s ease-out;
+}
+@keyframes enter {
+  from {
+    transform: translateY(4px);
+    opacity: 0.6;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0.25;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+:root.light {
+  color-scheme: light;
+  --bg: #f2f5f9;
+  --panel: white;
+  --line: #dbe4ea;
+  --text: #122338;
+  --muted: #55677c;
+  --mint: #087960;
+}
+.light aside,
+.light header,
+.light .overlay section {
+  background: white;
+}
+.light button,
+.light .button,
+.light select,
+.light input:not([hidden]) {
+  background: #f7f9fc;
+  color: var(--text);
+  border-color: #d7e0ea;
+}
+.light button.primary {
+  color: white;
+  background: #087961;
+}
+.light button.primary:hover {
+  background: #075c4e;
+}
+.light .link,
+.light .plain,
+.light nav button,
+.light .tabs button {
+  background: none;
+  border-color: transparent;
+}
+.light .link,
+.light .results .link {
+  color: var(--mint);
+}
+.light button:hover,
+.light nav .selected,
+.light .options .on,
+.light .tabs .on,
+.light .highlight {
+  background: #dcf4ed;
+  color: #056a55;
+}
+.light .tabs,
+.light th {
+  background: #eef3f7;
+}
+.light .cardtop,
+.light td,
+.light .row strong,
+.light .towerlabels strong,
+.light .statline strong,
+.light .allocation strong,
+.light label,
+.light header strong,
+.light .brand small,
+.light .summary .link,
+.light .allocation,
+.light .notice span,
+.light .bottom,
+.light .handle span,
+.light .rec h2,
+.light .rec summary {
+  color: #344760;
+}
+.light .notice {
+  background: #fff4e2;
+  color: #794308;
+  border-color: #f3d9b1;
+}
+.light .notice.clear,
+.light .progress,
+.light .rec {
+  background: #e9f8f5;
+  color: #10664d;
+  border-color: #bcded9;
+}
+.light .error {
+  background: #ffece7;
+  color: #8f241f;
+}
+.light .gold {
+  color: #9d5e09;
+}
+.light .sky {
+  color: #255ea0;
+}
+.light .violet {
+  color: #7352bf;
+}
+.light text {
+  fill: #52667a;
+}
+.light .scatter button {
+  background: #8466d2;
+}
+.light .scatter button.ok,
+.light .bar i {
+  background: #087961;
+}
+.light .scatter button.picked {
+  outline-color: #0c2130;
+}
+.light .tick,
+.light .xtick {
+  color: #405475;
+}
+.light .frontier .riskline {
+  border-color: #ad6504;
+}
+.light .bar div {
+  background: #edf1f5;
+}
+.light .bar:last-child i {
+  background: #d86553;
+}
+.light .status {
+  box-shadow: 0 0 0 4px #cff2e5;
+}
+.light .overlay {
+  background: #04102163;
+}
+.light .intro button {
+  background: #54ecc5;
+  color: #082721;
+}
+@media (max-width: 930px) {
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .twins {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 620px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .lineplot text {
+    font-size: 18px;
+  }
+  .twins .lineplot text {
+    font-size: 12px;
+  }
+  header .plain {
+    padding: 5px;
+  }
+  header strong {
+    font-size: 11px;
+  }
+  header button:last-child {
+    padding: 8px;
+  }
+  .plotkeys {
+    justify-content: start;
+  }
+  .brief .row {
+    flex-wrap: wrap;
+  }
+  .heat td,
+  .heat th {
+    padding: 12px;
+  }
+  .twins > div {
+    padding: 12px;
+  }
+  .statline {
+    row-gap: 16px;
+  }
+}
+@media print {
+  body:has(.brief),
+  .brief,
+  .brief * {
+    background: white !important;
+    color: #1d3042 !important;
+  }
+  .brief {
+    padding: 0;
+    margin: 0;
+    border: none;
+    break-inside: auto;
+  }
+  .brief h1 {
+    font-size: 23px;
+  }
+  .brief p {
+    font-size: 12px;
+  }
+  .brief table td,
+  .brief table th {
+    font-size: 11px;
+  }
+  .app:has(.brief) .pagehead {
+    display: none;
+  }
+  .app:has(.brief) article {
+    margin: 0;
+  }
+}
+
+.confidence,
+.confidence label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.confidence {
+  margin: 8px 0 14px;
+}
+.confidence select {
+  margin: 0;
+  padding: 5px 7px;
+  width: auto;
+  font-size: 12px;
+}
+.trial {
+  background: linear-gradient(100deg, #1bc4980d, transparent), var(--panel);
+}
+.trial .row span {
+  color: var(--mint);
+  font-size: 12px;
+}
+.light .brand small,
+.light .bottom small {
+  color: #546a80;
+}
+@media print {
+  .confidence label {
+    display: none;
+  }
+}

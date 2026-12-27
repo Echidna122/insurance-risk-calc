@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+dist/
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/danish.csv
+.env
+*.xlsx
+*.log
